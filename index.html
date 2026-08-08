@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>CremyCloud – Artisan Ice Cream, Crafted for the Extraordinary</title>
+  <meta name="description"
+    content="CremyCloud crafts small-batch, premium artisan ice cream from pure, natural ingredients. Indulge in flavors designed for those who demand the finest." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/splitting/dist/splitting.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#" class="nav-logo">Cremy<span>Cloud</span></a>
+    <ul class="nav-links">
+      <li><a href="#features">Craftsmanship</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#flavors">Flavors</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#flavors" class="btn btn-primary nav-cta">Order Now</a>
+    <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="#features">Craftsmanship</a>
+    <a href="#about">Our Story</a>
+    <a href="#flavors">Flavors</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#flavors" class="btn btn-primary" style="margin-top:8px;">Order Now</a>
+  </div>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-wrapper" role="marquee" aria-label="Highlights">
+    <div class="marquee-track">
+      <span><i class="fa-solid fa-star"></i>Small-Batch Artisan</span>
+      <span><i class="fa-solid fa-leaf"></i>100% Natural Ingredients</span>
+      <span><i class="fa-solid fa-fire"></i>Limited Batches Daily</span>
+      <span><i class="fa-solid fa-award"></i>Award-Winning Flavors</span>
+      <span><i class="fa-solid fa-truck-fast"></i>Free Delivery Over $60</span>
+      <span><i class="fa-solid fa-star"></i>Small-Batch Artisan</span>
+      <span><i class="fa-solid fa-leaf"></i>100% Natural Ingredients</span>
+      <span><i class="fa-solid fa-fire"></i>Limited Batches Daily</span>
+      <span><i class="fa-solid fa-award"></i>Award-Winning Flavors</span>
+      <span><i class="fa-solid fa-truck-fast"></i>Free Delivery Over $60</span>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <!-- Image-sequence canvas background -->
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <!-- Dark cinematic overlay -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-bolt"></i> Limited Batch — Order Before It's Gone
+        </div>
+        <h1 class="hero-title" id="hero-heading">
+          Taste the Cloud.<br><em>Feel the Luxury.</em>
+        </h1>
+        <p class="hero-sub">Artisan ice cream crafted in small batches, from the world's purest ingredients. Every scoop
+          is an experience — not just a dessert.</p>
+        <div class="hero-actions">
+          <a href="#flavors" class="btn btn-primary"><i class="fa-solid fa-ice-cream"></i> Explore Flavors</a>
+          <a href="#about" class="btn btn-outline"><i class="fa-solid fa-play"></i> Our Story</a>
+        </div>
+      </div>
+    </div>
+    <!-- <div class="hero-scroll" aria-hidden="true"> -->
+    <!-- <span>Scroll</span> -->
+    <!-- <i class="fa-solid fa-chevron-down"></i> -->
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section id="stats" aria-label="Brand statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-count="48" data-suffix="K+">0</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="26" data-suffix="+">0</div>
+          <div class="stat-label">Signature Flavors</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="8" data-suffix=" Yrs">0</div>
+          <div class="stat-label">Of Artisan Craft</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="99" data-suffix="%">0</div>
+          <div class="stat-label">Natural Ingredients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features" aria-labelledby="features-heading">
+    <div class="container">
+      <header class="features-header text-center reveal">
+        <p class="section-tag">Why CremyCloud</p>
+        <h2 class="section-title" id="features-heading" data-splitting data-effect2>Crafted With <span
+            class="gold-text">Obsession</span></h2>
+        <p class="section-subtitle">Every detail, every ingredient, every batch — held to an impossible standard. That's
+          the CremyCloud promise.</p>
+      </header>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+          <h3 class="feature-title">Pure, Natural Ingredients</h3>
+          <p class="feature-desc">We source cream from pasture-raised cows, fresh seasonal fruits, and single-origin
+            chocolate. Zero artificial flavors. Zero shortcuts.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-hands"></i></div>
+          <h3 class="feature-title">Handcrafted in Small Batches</h3>
+          <p class="feature-desc">Our artisans churn every batch by hand in limited quantities. This isn't factory ice
+            cream — it's edible artistry.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-snowflake"></i></div>
+          <h3 class="feature-title">Premium Slow-Freeze Method</h3>
+          <p class="feature-desc">Our exclusive slow-freeze technique creates the creamiest, densest texture imaginable
+            — cloud-like on your palate.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon"><i class="fa-solid fa-flask"></i></div>
+          <h3 class="feature-title">Chef-Developed Recipes</h3>
+          <p class="feature-desc">Designed by Michelin-trained dessert chefs. Each flavor profile is a balance of art
+            and science, refined over hundreds of tests.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-img-wrap reveal">
+          <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=800&q=80"
+            alt="Artisan ice cream being crafted by hand" loading="lazy" width="800" height="520" />
+          <div class="about-img-overlay">
+            <p>Founded</p>
+            <strong>Since 2016</strong>
+          </div>
+        </div>
+        <div class="about-body reveal">
+          <p class="section-tag">Our Story</p>
+          <h2 class="section-title" id="about-heading" data-splitting data-effect10>Born from a <span
+              class="gold-text">Passion</span> for the Perfect Scoop</h2>
+          <p>It started in a tiny kitchen in Vermont. <strong>Founder Mia Chen</strong> couldn't find ice cream that
+            felt truly luxurious — so she made her own. She spent two years perfecting a recipe that was
+            <strong>impossibly creamy, intensely flavored, and made with nothing but the best.</strong>
+          </p>
+          <p>Today, CremyCloud ships to over 30 states, but the philosophy hasn't changed: <strong>never compromise,
+              never rush, never settle.</strong> Every pint is still made with the same obsession that started in that
+            little kitchen.</p>
+          <p>We believe dessert is an <strong>experience</strong>, not an afterthought. Your moment deserves the best —
+            and we're here to deliver it.</p>
+          <a href="#flavors" class="btn btn-primary"><i class="fa-solid fa-arrow-right"></i> Taste Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FLAVORS ===== -->
+  <section id="flavors" aria-labelledby="flavors-heading">
+    <div class="container">
+      <header class="flavors-header text-center reveal">
+        <p class="section-tag">Signature Collection</p>
+        <h2 class="section-title" id="flavors-heading" data-splitting data-effect11>Flavors That <span
+            class="gold-text">Haunt You</span></h2>
+        <p class="section-subtitle">Six extraordinary flavors. Each one a masterpiece. Crafted to make you close your
+          eyes and just… breathe.</p>
+      </header>
+      <div class="flavors-grid">
+        <article class="flavor-card reveal">
+          <div class="flavor-img">
+            <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=600&q=80"
+              alt="Midnight Dark Chocolate ice cream" loading="lazy" width="600" height="400" />
+            <span class="flavor-tag">Best Seller</span>
+          </div>
+          <div class="flavor-body">
+            <h3 class="flavor-name">Midnight Dark Chocolate</h3>
+            <p class="flavor-desc">72% single-origin Ecuadorian cacao blended into ultra-rich, bittersweet perfection.
+              Intense, complex, unforgettable.</p>
+            <div class="flavor-footer">
+              <span class="flavor-price">$14.99</span>
+              <button class="flavor-btn">Add to Order</button>
+            </div>
+          </div>
+        </article>
+        <article class="flavor-card reveal">
+          <div class="flavor-img">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=600&q=80"
+              alt="Bourbon Salted Caramel ice cream" loading="lazy" width="600" height="400" />
+            <span class="flavor-tag">Limited Batch</span>
+          </div>
+          <div class="flavor-body">
+            <h3 class="flavor-name">Bourbon Salted Caramel</h3>
+            <p class="flavor-desc">Slow-cooked caramel kissed with aged Kentucky bourbon and a whisper of fleur de sel.
+              Dangerously addictive.</p>
+            <div class="flavor-footer">
+              <span class="flavor-price">$15.99</span>
+              <button class="flavor-btn">Add to Order</button>
+            </div>
+          </div>
+        </article>
+        <article class="flavor-card reveal">
+          <div class="flavor-img">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=600&q=80"
+              alt="Vanilla Bean Cloud ice cream" loading="lazy" width="600" height="400" />
+            <span class="flavor-tag">Classic</span>
+          </div>
+          <div class="flavor-body">
+            <h3 class="flavor-name">Tahitian Vanilla Cloud</h3>
+            <p class="flavor-desc">Hand-scraped Tahitian vanilla beans steeped in the richest cream you've ever tasted.
+              Simple. Pure. Flawless.</p>
+            <div class="flavor-footer">
+              <span class="flavor-price">$13.99</span>
+              <button class="flavor-btn">Add to Order</button>
+            </div>
+          </div>
+        </article>
+        <article class="flavor-card reveal">
+          <div class="flavor-img">
+            <img src="https://images.unsplash.com/photo-1557142046-c704a3adf364?w=600&q=80"
+              alt="Strawberry Champagne ice cream" loading="lazy" width="600" height="400" />
+            <span class="flavor-tag">New Arrival</span>
+          </div>
+          <div class="flavor-body">
+            <h3 class="flavor-name">Strawberry Champagne</h3>
+            <p class="flavor-desc">Sun-ripened strawberries macerated with a splash of brut champagne. Fruity,
+              effervescent, and impossibly light.</p>
+            <div class="flavor-footer">
+              <span class="flavor-price">$14.99</span>
+              <button class="flavor-btn">Add to Order</button>
+            </div>
+          </div>
+        </article>
+        <article class="flavor-card reveal">
+          <div class="flavor-img">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80" alt="Matcha Gold ice cream"
+              loading="lazy" width="600" height="400" />
+            <span class="flavor-tag">Fan Favorite</span>
+          </div>
+          <div class="flavor-body">
+            <h3 class="flavor-name">Ceremonial Matcha Gold</h3>
+            <p class="flavor-desc">Ceremonial-grade Japanese matcha woven into velvet cream. Earthy, vibrant, and
+              beautifully balanced.</p>
+            <div class="flavor-footer">
+              <span class="flavor-price">$15.99</span>
+              <button class="flavor-btn">Add to Order</button>
+            </div>
+          </div>
+        </article>
+        <article class="flavor-card reveal">
+          <div class="flavor-img">
+            <img src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?w=600&q=80"
+              alt="Honey Lavender Mist ice cream" loading="lazy" width="600" height="400" />
+            <span class="flavor-tag">Chef's Pick</span>
+          </div>
+          <div class="flavor-body">
+            <h3 class="flavor-name">Honey Lavender Mist</h3>
+            <p class="flavor-desc">Raw wildflower honey with hand-dried Provençal lavender. Floral, fragrant, and
+              ethereally smooth.</p>
+            <div class="flavor-footer">
+              <span class="flavor-price">$15.99</span>
+              <button class="flavor-btn">Add to Order</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="why-grid">
+        <div>
+          <p class="section-tag reveal">Why CremyCloud</p>
+          <h2 class="section-title" id="why-heading" data-splitting data-effect6>The Difference <span
+              class="gold-text">You Can Taste</span></h2>
+          <div class="why-list">
+            <div class="why-item reveal">
+              <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="why-text">
+                <h4>100% Satisfaction Guarantee</h4>
+                <p>Not delighted? Full refund. No questions. That's how confident we are.</p>
+              </div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon"><i class="fa-solid fa-box"></i></div>
+              <div class="why-text">
+                <h4>Insulated Overnight Shipping</h4>
+                <p>Our cold-chain packaging keeps your order at perfect temperature, guaranteed.</p>
+              </div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon"><i class="fa-solid fa-certificate"></i></div>
+              <div class="why-text">
+                <h4>No Artificial Anything</h4>
+                <p>Every label is clean. No gums, no fillers, no artificial colors or flavors. Ever.</p>
+              </div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon"><i class="fa-solid fa-recycle"></i></div>
+              <div class="why-text">
+                <h4>Sustainably Sourced & Packaged</h4>
+                <p>We partner with ethical farms and use 100% compostable packaging.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-img reveal">
+          <img src="https://images.unsplash.com/photo-1576506295286-5cda18df43e7?w=800&q=80"
+            alt="Premium ice cream pint close-up" loading="lazy" width="800" height="480" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" aria-labelledby="testi-heading">
+    <div class="container">
+      <header class="text-center reveal">
+        <p class="section-tag">Voices of Delight</p>
+        <h2 class="section-title" id="testi-heading" data-splitting data-effect8>They <span class="gold-text">Couldn't
+            Stop</span> at One Scoop</h2>
+      </header>
+      <div class="testimonials-grid">
+        <article class="testi-card reveal">
+          <div class="testi-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+              class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testi-text">"The Midnight Dark Chocolate ruined every other ice cream for me. I literally cannot eat
+            anything else now. Worth every penny."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80"
+              alt="Sarah M." loading="lazy" width="44" height="44" />
+            <div>
+              <p class="testi-name">Sarah M.</p>
+              <p class="testi-role">Food Blogger, NYC</p>
+            </div>
+          </div>
+        </article>
+        <article class="testi-card reveal">
+          <div class="testi-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+              class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testi-text">"I ordered the tasting box for a dinner party and my guests thought I had hired a
+            Michelin-star pastry chef. Absolutely divine."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80"
+              alt="James R." loading="lazy" width="44" height="44" />
+            <div>
+              <p class="testi-name">James R.</p>
+              <p class="testi-role">Home Chef, Austin TX</p>
+            </div>
+          </div>
+        </article>
+        <article class="testi-card reveal">
+          <div class="testi-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+              class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testi-text">"The Honey Lavender Mist is the most elegant thing I've ever eaten. CremyCloud is on
+            another level. I subscribe monthly now."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80"
+              alt="Priya K." loading="lazy" width="44" height="44" />
+            <div>
+              <p class="testi-name">Priya K.</p>
+              <p class="testi-role">Pastry Chef, Chicago</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <header class="text-center reveal">
+        <p class="section-tag">Got Questions?</p>
+        <h2 class="section-title" id="faq-heading" data-splitting data-effect3>We Have <span
+            class="gold-text">Answers</span></h2>
+      </header>
+      <div class="faq-list" role="list">
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false">How is CremyCloud shipped? <i
+              class="fa-solid fa-plus"></i></button>
+          <div class="faq-a">
+            <p>All orders ship overnight in our proprietary insulated packaging with dry ice to ensure your ice cream
+              arrives perfectly frozen, no matter where you are in the US.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Are the ingredients really all-natural? <i
+              class="fa-solid fa-plus"></i></button>
+          <div class="faq-a">
+            <p>Absolutely. We use zero artificial flavors, colors, or preservatives. Every ingredient is sourced from
+              certified ethical suppliers and clearly listed on our labels.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you offer subscriptions or tasting boxes? <i
+              class="fa-solid fa-plus"></i></button>
+          <div class="faq-a">
+            <p>Yes! Our monthly "Cloud Club" subscription ships 4 seasonal pints right to your door. Our Tasting Box
+              includes 6 mini pints — perfect for gifting or discovering your new favorite.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What if I'm not satisfied with my order? <i
+              class="fa-solid fa-plus"></i></button>
+          <div class="faq-a">
+            <p>We stand behind every scoop. If you're not 100% delighted, contact us within 7 days and we'll issue a
+              full refund or reship your order — no questions asked, no hassle.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you cater to dietary restrictions? <i
+              class="fa-solid fa-plus"></i></button>
+          <div class="faq-a">
+            <p>We offer several dairy-free and vegan options made with oat milk and coconut cream. Gluten-free options
+              are clearly labeled. Our allergen guide is available on every product page.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section id="cta-banner" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-banner-inner reveal">
+        <span class="cta-banner-tag"><i class="fa-solid fa-fire-flame-curved"></i> Today Only — Limited Stock</span>
+        <h2 class="cta-banner-title" id="cta-heading" data-splitting data-effect12>Your Perfect Scoop<br><span
+            class="gold-text">Awaits Right Now.</span></h2>
+        <p class="cta-banner-sub">Don't let another ordinary dessert disappoint you. Order today and experience what ice
+          cream was always meant to be.</p>
+        <div class="cta-actions">
+          <a href="#flavors" class="btn btn-primary" style="font-size:1.05rem;padding:16px 40px;"><i
+              class="fa-solid fa-ice-cream"></i> Taste Luxury Now</a>
+          <a href="#newsletter" class="btn btn-outline">Get 20% Off First Order</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section id="newsletter" aria-labelledby="newsletter-heading">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text reveal">
+          <p class="section-tag">Exclusive Offer</p>
+          <h2 class="section-title" id="newsletter-heading">Get <span class="gold-text">20% Off</span> Your First Order
+          </h2>
+          <p>Join 48,000+ ice cream lovers. Get exclusive flavors, early access, and members-only deals.</p>
+        </div>
+        <form class="newsletter-form reveal" id="newsletter-form" novalidate aria-label="Email newsletter signup">
+          <input type="email" placeholder="Enter your email address" aria-label="Email address" required />
+          <button type="submit" class="btn btn-primary">Claim 20% Off</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo">Cremy<span>Cloud</span></span>
+          <p>Artisan ice cream crafted in small batches, from the world's finest ingredients. Luxury, one scoop at a
+            time.</p>
+          <div class="footer-socials" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">All Flavors</a></li>
+            <li><a href="#">Tasting Box</a></li>
+            <li><a href="#">Cloud Club</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Craftsmanship</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CremyCloud. All rights reserved. Made with <span>&#9829;</span> &amp; cream.</p>
+        <p><a href="#" style="color:var(--text-muted);margin-right:16px;">Privacy Policy</a><a href="#"
+            style="color:var(--text-muted);">Terms of Use</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);</script>
+  <script src="https://unpkg.com/splitting/dist/splitting.min.js"></script>
+  <script src="js/main.js"></script>
+</
