@@ -481,3 +481,16 @@ footer { padding: 64px 0 32px; }
 @media (prefers-reduced-motion: reduce) {
   .splitting .char { animation: none !important; transition: none !important; transform: none !important; opacity: 1 !important; filter: none !important; }
 }
+
+/* =============================================
+   Three.js 3D Tubes Cursor Canvas Overlay
+   ============================================= */
+#cursor-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
