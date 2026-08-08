@@ -483,14 +483,82 @@ footer { padding: 64px 0 32px; }
 }
 
 /* =============================================
-   Three.js 3D Tubes Cursor Canvas Overlay
+   Custom Cursor
    ============================================= */
-#cursor-canvas {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 9999;
+
+/* Hide default cursor on non-touch devices */
+@media (pointer: fine) {
+  html, body, a, button, [role="button"],
+  input, textarea, select, label { cursor: none !important; }
 }
+
+/* ── Shared base ───────────────────────────── */
+#cursor-dot,
+#cursor-ring {
+  position: fixed;
+  top: 0; left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  opacity: 0;                          /* hidden until first mousemove */
+  will-change: transform;
+}
+
+/* ── Dot (snaps instantly) ─────────────────── */
+#cursor-dot {
+  width: 8px; height: 8px;
+  background: var(--gold);
+  box-shadow: 0 0 10px rgba(212,169,76,0.9), 0 0 20px rgba(212,169,76,0.4);
+  margin: -4px 0 0 -4px;
+  transition: width 0.2s ease, height 0.2s ease,
+              background 0.2s ease, margin 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+/* ── Ring (follows with lerp lag) ──────────── */
+#cursor-ring {
+  width: 36px; height: 36px;
+  border: 1.5px solid rgba(212,169,76,0.55);
+  background: transparent;
+  margin: -18px 0 0 -18px;
+  transition: width 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+              height 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+              border-color 0.35s ease, margin 0.35s ease,
+              background 0.35s ease;
+}
+
+/* ── Hover state ───────────────────────────── */
+#cursor-dot.hovering {
+  width: 12px; height: 12px;
+  margin: -6px 0 0 -6px;
+  background: var(--gold-light);
+  box-shadow: 0 0 16px rgba(240,204,122,0.9), 0 0 32px rgba(240,204,122,0.4);
+}
+
+#cursor-ring.hovering {
+  width: 56px; height: 56px;
+  margin: -28px 0 0 -28px;
+  border-color: rgba(212,169,76,0.85);
+  background: rgba(212,169,76,0.05);
+}
+
+/* ── Click state ───────────────────────────── */
+#cursor-dot.clicking {
+  width: 6px; height: 6px;
+  margin: -3px 0 0 -3px;
+  background: var(--gold-light);
+}
+
+#cursor-ring.clicking {
+  width: 28px; height: 28px;
+  margin: -14px 0 0 -14px;
+  border-color: var(--gold);
+  background: rgba(212,169,76,0.08);
+}
+
+/* ── Reduced motion: hide custom cursor ──── */
+@media (prefers-reduced-motion: reduce) {
+  #cursor-dot, #cursor-ring { display: none !important; }
+  html, body, a, button { cursor: auto !important; }
+}
+
